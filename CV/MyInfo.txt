@@ -1,0 +1,4 @@
+dev
+videogame
+gym
+bike
